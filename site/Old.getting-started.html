@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting Started</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="color-scheme" content="dark light">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h9l7 7v9a2 2 0 0 1-2 2H4z"/><path fill="currentColor" d="M13 4v7h7"/></svg>
+        <span>Lua Library Docs</span>
+      </div>
+      <div class="search">
+        <input id="search" type="search" placeholder="Search the docs…" spellcheck="false" autocomplete="off">
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <nav class="nav">
+        <ul><li class="page"><a href="index.html" style="--d:0">Home</a></li><li class="page"><a href="LoremIpsum.html" style="--d:0">LoremIpsum</a></li><li class="folder">
+      <details>
+        <summary style="--d:0">Old</summary>
+        <ul><li class="page"><a href="Old.index.html" style="--d:1">Introduction</a></li><li class="page"><a href="Old.getting-started.html" style="--d:1">Getting Started</a></li><li class="folder">
+      <details>
+        <summary style="--d:1">api</summary>
+        <ul><li class="page"><a href="Old.api.overview.html" style="--d:2">API Overview</a></li><li class="page"><a href="Old.api.functions.html" style="--d:2">Functions</a></li><li class="folder">
+      <details>
+        <summary style="--d:2">Functions</summary>
+        <ul><li class="page"><a href="Old.api.Functions.test.html" style="--d:3">test</a></li></ul>
+      </details>
+    </li></ul>
+      </details>
+    </li></ul>
+      </details>
+    </li></ul>
+      </nav>
+    </aside>
+    <main class="content">
+      <article class="doc">
+        <h1 id="getting-started">Getting Started</h1>
+<p>This guide shows how to generate and ship your docs.</p>
+<h2 id="install">Install</h2>
+<pre class="shiki shiki-themes dark-plus" style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0"><code class="language-bash"><span class="line"><span style="color:#DCDCAA">npm</span><span style="color:#CE9178"> install</span></span></code></pre>
+<h2 id="build">Build</h2>
+<pre class="shiki shiki-themes dark-plus" style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0"><code class="language-bash"><span class="line"><span style="color:#DCDCAA">npm</span><span style="color:#CE9178"> run</span><span style="color:#CE9178"> build</span></span></code></pre>
+<p>Generated files go to <code>site/</code>. Open <code>site/index.html</code> directly in your browser (no server needed).</p>
+<h2 id="authoring-pages">Authoring Pages</h2>
+<p>Create Markdown files under <code>docs/</code>. You can make folders like <code>docs/api</code> and add pages inside. Links like <code>[API Overview](./api/overview.md)</code> are rewritten to <code>.html</code>.</p>
+<h2 id="lua-script-blocks">Lua Script Blocks</h2>
+<p>Add fenced code blocks with <code>lua</code> for highlighting:</p>
+<pre class="shiki shiki-themes dark-plus" style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0"><code class="language-lua"><span class="line"><span style="color:#6A9955">-- example: hello</span></span>
+<span class="line"><span style="color:#C586C0">function</span><span style="color:#DCDCAA"> hello</span><span style="color:#D4D4D4">(</span><span style="color:#9CDCFE">name</span><span style="color:#D4D4D4">)</span></span>
+<span class="line"><span style="color:#C586C0">  return</span><span style="color:#CE9178"> "Hello, "</span><span style="color:#D4D4D4">..</span><span style="color:#9CDCFE">name</span><span style="color:#D4D4D4">..</span><span style="color:#CE9178">"!"</span></span>
+<span class="line"><span style="color:#C586C0">end</span></span>
+<span class="line"><span style="color:#DCDCAA">print</span><span style="color:#D4D4D4">(</span><span style="color:#DCDCAA">hello</span><span style="color:#D4D4D4">(</span><span style="color:#CE9178">"world"</span><span style="color:#D4D4D4">))</span></span></code></pre>
+<p>You can also include JSON configuration and JavaScript snippets:</p>
+<pre class="shiki shiki-themes dark-plus" style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0"><code class="language-json"><span class="line"><span style="color:#D4D4D4">{ </span><span style="color:#9CDCFE">"name"</span><span style="color:#D4D4D4">: </span><span style="color:#CE9178">"my-lib"</span><span style="color:#D4D4D4">, </span><span style="color:#9CDCFE">"version"</span><span style="color:#D4D4D4">: </span><span style="color:#CE9178">"1.0.0"</span><span style="color:#D4D4D4"> }</span></span></code></pre>
+<pre class="shiki shiki-themes dark-plus" style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0"><code class="language-js"><span class="line"><span style="color:#9CDCFE">console</span><span style="color:#D4D4D4">.</span><span style="color:#DCDCAA">log</span><span style="color:#D4D4D4">(</span><span style="color:#CE9178">"This is just a snippet to explain usage"</span><span style="color:#D4D4D4">);</span></span></code></pre>
+
+      </article>
+      <footer class="footer">
+        <span>Generated with <strong>lua-docgen</strong>. No network required.</span>
+      </footer>
+    </main>
+  </div>
+  <script>window.__ASSET_PATH__="assets";</script>
+  <script src="assets/search-index.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/nav.js"></script>
+</body>
+</html>

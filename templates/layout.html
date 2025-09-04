@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <link rel="icon" href="{{ASSET_PATH}}/favicon.svg">
+  <link rel="stylesheet" href="{{ASSET_PATH}}/css/style.css">
+  <meta name="color-scheme" content="dark light">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h9l7 7v9a2 2 0 0 1-2 2H4z"/><path fill="currentColor" d="M13 4v7h7"/></svg>
+        <span>Lua Library Docs</span>
+      </div>
+      <div class="search">
+        <input id="search" type="search" placeholder="Search the docs…" spellcheck="false" autocomplete="off">
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <nav class="nav">
+        {{SIDEBAR}}
+      </nav>
+    </aside>
+    <main class="content">
+      <article class="doc">
+        {{CONTENT}}
+      </article>
+      <footer class="footer">
+        <span>Generated with <strong>lua-docgen</strong>. No network required.</span>
+      </footer>
+    </main>
+  </div>
+  <script>window.__ASSET_PATH__="{{ASSET_PATH}}";</script>
+  <script src="{{ASSET_PATH}}/search-index.js"></script>
+  <script src="{{ASSET_PATH}}/js/search.js"></script>
+  <script src="{{ASSET_PATH}}/js/nav.js"></script>
+</body>
+</html>

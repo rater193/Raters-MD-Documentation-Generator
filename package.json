@@ -1,0 +1,19 @@
+{
+  "name": "lua-docgen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple static documentation generator for a Lua library (dark theme, offline, searchable).",
+  "scripts": {
+    "build": "node build.js",
+    "clean": "node -e \"require('fs').rmSync('site', {recursive:true, force:true})\"",
+    "serve": "npx http-server site -p 8080 -c-1"
+  },
+  "dependencies": {
+    "@shikijs/markdown-it": "^3.12.2",
+    "@shikijs/transformers": "^3.12.2",
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.9.0",
+    "markdown-it": "^13.0.2",
+    "shiki": "^3.12.2"
+  }
+}

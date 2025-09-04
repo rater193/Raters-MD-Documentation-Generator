@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Functions</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="color-scheme" content="dark light">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h9l7 7v9a2 2 0 0 1-2 2H4z"/><path fill="currentColor" d="M13 4v7h7"/></svg>
+        <span>Lua Library Docs</span>
+      </div>
+      <div class="search">
+        <input id="search" type="search" placeholder="Search the docs…" spellcheck="false" autocomplete="off">
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <nav class="nav">
+        <ul><li class="page"><a href="index.html" style="--d:0">Home</a></li><li class="page"><a href="LoremIpsum.html" style="--d:0">LoremIpsum</a></li><li class="folder">
+      <details>
+        <summary style="--d:0">Old</summary>
+        <ul><li class="page"><a href="Old.index.html" style="--d:1">Introduction</a></li><li class="page"><a href="Old.getting-started.html" style="--d:1">Getting Started</a></li><li class="folder">
+      <details>
+        <summary style="--d:1">api</summary>
+        <ul><li class="page"><a href="Old.api.overview.html" style="--d:2">API Overview</a></li><li class="page"><a href="Old.api.functions.html" style="--d:2">Functions</a></li><li class="folder">
+      <details>
+        <summary style="--d:2">Functions</summary>
+        <ul><li class="page"><a href="Old.api.Functions.test.html" style="--d:3">test</a></li></ul>
+      </details>
+    </li></ul>
+      </details>
+    </li></ul>
+      </details>
+    </li></ul>
+      </nav>
+    </aside>
+    <main class="content">
+      <article class="doc">
+        <h1 id="functions">Functions</h1>
+<p>Below is a documented set of functions. Use this as a template.</p>
+<h2 id="math-add-a-b"><code>math.add(a, b)</code></h2>
+<p>Adds two numbers.</p>
+<pre class="shiki shiki-themes dark-plus" style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0"><code class="language-lua"><span class="line"><span style="color:#6A9955">--- Adds two numbers</span></span>
+<span class="line"><span style="color:#6A9955">-- @</span><span style="color:#569CD6">param</span><span style="color:#6A9955"> a number</span></span>
+<span class="line"><span style="color:#6A9955">-- @</span><span style="color:#569CD6">param</span><span style="color:#6A9955"> b number</span></span>
+<span class="line"><span style="color:#6A9955">-- @</span><span style="color:#569CD6">return</span><span style="color:#6A9955"> number</span></span>
+<span class="line"><span style="color:#C586C0">function</span><span style="color:#DCDCAA"> math</span><span style="color:#D4D4D4">.</span><span style="color:#DCDCAA">add</span><span style="color:#D4D4D4">(</span><span style="color:#9CDCFE">a</span><span style="color:#D4D4D4">, </span><span style="color:#9CDCFE">b</span><span style="color:#D4D4D4">)</span></span>
+<span class="line"><span style="color:#C586C0">  return</span><span style="color:#9CDCFE"> a</span><span style="color:#D4D4D4"> + </span><span style="color:#9CDCFE">b</span></span>
+<span class="line"><span style="color:#C586C0">end</span></span></code></pre>
+<h2 id="vec3-distance-a-b"><code>vec3.distance(a, b)</code></h2>
+<p>Computes Euclidean distance between 3D points <code>a</code> and <code>b</code>.</p>
+<pre class="shiki shiki-themes dark-plus" style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0"><code class="language-lua"><span class="line"><span style="color:#6A9955">--- Distance between two vec3 positions</span></span>
+<span class="line"><span style="color:#6A9955">-- @</span><span style="color:#569CD6">param</span><span style="color:#6A9955"> a table: {x, y, z}</span></span>
+<span class="line"><span style="color:#6A9955">-- @</span><span style="color:#569CD6">param</span><span style="color:#6A9955"> b table: {x, y, z}</span></span>
+<span class="line"><span style="color:#6A9955">-- @</span><span style="color:#569CD6">return</span><span style="color:#6A9955"> number</span></span>
+<span class="line"><span style="color:#C586C0">function</span><span style="color:#DCDCAA"> vec3</span><span style="color:#D4D4D4">.</span><span style="color:#DCDCAA">distance</span><span style="color:#D4D4D4">(</span><span style="color:#9CDCFE">a</span><span style="color:#D4D4D4">, </span><span style="color:#9CDCFE">b</span><span style="color:#D4D4D4">)</span></span>
+<span class="line"><span style="color:#569CD6">  local</span><span style="color:#9CDCFE"> dx</span><span style="color:#D4D4D4"> = </span><span style="color:#9CDCFE">a</span><span style="color:#D4D4D4">.</span><span style="color:#4EC9B0">x</span><span style="color:#D4D4D4"> - </span><span style="color:#9CDCFE">b</span><span style="color:#D4D4D4">.</span><span style="color:#4EC9B0">x</span></span>
+<span class="line"><span style="color:#569CD6">  local</span><span style="color:#9CDCFE"> dy</span><span style="color:#D4D4D4"> = </span><span style="color:#9CDCFE">a</span><span style="color:#D4D4D4">.</span><span style="color:#4EC9B0">y</span><span style="color:#D4D4D4"> - </span><span style="color:#9CDCFE">b</span><span style="color:#D4D4D4">.</span><span style="color:#4EC9B0">y</span></span>
+<span class="line"><span style="color:#569CD6">  local</span><span style="color:#9CDCFE"> dz</span><span style="color:#D4D4D4"> = </span><span style="color:#9CDCFE">a</span><span style="color:#D4D4D4">.</span><span style="color:#4EC9B0">z</span><span style="color:#D4D4D4"> - </span><span style="color:#9CDCFE">b</span><span style="color:#D4D4D4">.</span><span style="color:#4EC9B0">z</span></span>
+<span class="line"><span style="color:#C586C0">  return</span><span style="color:#DCDCAA"> math.sqrt</span><span style="color:#D4D4D4">(</span><span style="color:#9CDCFE">dx</span><span style="color:#D4D4D4">*</span><span style="color:#9CDCFE">dx</span><span style="color:#D4D4D4"> + </span><span style="color:#9CDCFE">dy</span><span style="color:#D4D4D4">*</span><span style="color:#9CDCFE">dy</span><span style="color:#D4D4D4"> + </span><span style="color:#9CDCFE">dz</span><span style="color:#D4D4D4">*</span><span style="color:#9CDCFE">dz</span><span style="color:#D4D4D4">)</span></span>
+<span class="line"><span style="color:#C586C0">end</span></span></code></pre>
+
+      </article>
+      <footer class="footer">
+        <span>Generated with <strong>lua-docgen</strong>. No network required.</span>
+      </footer>
+    </main>
+  </div>
+  <script>window.__ASSET_PATH__="assets";</script>
+  <script src="assets/search-index.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/nav.js"></script>
+</body>
+</html>
